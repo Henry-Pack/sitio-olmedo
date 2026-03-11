@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sítio Olmedo</title>
+
+    <link rel="stylesheet" href="./css/landing.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar" id="navbar">
+
+        <div class="nav-container">
+
+            <div class="logo">
+                Sítio Olmedo
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#estrutura">Estrutura</a></li>
+                <li><a href="#informacoes">Informações</a></li>
+                <li><a href="#familia">Família</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+
+            </ul>
+
+            <a href="agendamento.html" class="btn-reserva desktop-btn">
+                Faça sua reserva
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+
+        <img src="assets/hero.png" class="hero-bg">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+                Seu evento. Seu descanso.
+                <span>Seu momento de lazer.</span>
+            </h1>
+
+            <p>
+                O espaço ideal para reunir família e amigos em um ambiente amplo e preparado para momentos especiais.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="agendamento.html" class="btn-reserva">
+                    Faça sua reserva
+                </a>
+
+                <button class="btn-outline" onclick="scrollToSection('estrutura')">
+                    Conhecer a estrutura
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ESTRUTURA -->
+
+    <section id="estrutura" class="section">
+
+        <h2>Nossa Estrutura</h2>
+
+        <p class="section-sub">
+            Tudo que você precisa para um dia perfeito com quem você ama.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="assets/piscina.png">
+                <h3>Piscina</h3>
+                <p>Piscina ampla para diversão e relaxamento.</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/futmesa.png">
+                <h3>Mesa de Futmesa</h3>
+                <p>Perfeito para quem curte futebol</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/galpao.png">
+                <h3>Galpão Rústico</h3>
+                <p>Espaço completo para sua família.</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/flaflu.png">
+                <h3>Mesa de FlaFLu</h3>
+                <p>Diversão Garantida.</p>
+            </div>
+            <div class="card">
+                <img src="assets/fogueira.png">
+                <h3>Fogueira</h3>
+                <p>Área especial para momentos únicos.</p>
+            </div>
+            <div class="card">
+                <img src="assets/churrasqueira.png">
+                <h3>Churrasqueira</h3>
+                <p>Perfeita para preparar aquele almoço em família.</p>
+            </div>
+            <div class="card">
+                <img src="assets/volei.png">
+                <h3>Campo de Vôlei.</h3>
+                <p>Perfeito para jogar com a galera.</p>
+            </div>
+            <div class="card">
+                <img src="assets/casa.png">
+                <h3>Casa para pernoite.</h3>
+                <p>Para sua alegria durar mais.</p>
+            </div>
+
+
+        </div>
+
+        <div class="center">
+
+            <a href="agendamento.html" class="btn-reserva">
+                Reserve e aproveite nossa estrutura
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- INFOS -->
+
+    <section id="informacoes" class="section info-section">
+
+        <div class="info-container">
+
+            <div class="info-header fade-in-up">
+
+                <h2>Informações Importantes</h2>
+                <p>Tudo que você precisa saber antes de reservar.</p>
+
+            </div>
+
+            <div class="info-grid">
+
+                <!-- CARD 1 -->
+
+                <div class="info-card fade-in-up">
+
+                    <div class="info-icon">
+
+                        <!-- clock icon -->
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+
+                    </div>
+
+                    <h3>Diárias Normais</h3>
+
+                    <p>
+                        Uso do sítio das 08:00 até as 20:00 do mesmo dia. Aproveite um dia
+                        inteiro de lazer com sua família e amigos.
+                    </p>
+
+                </div>
+
+                <!-- CARD 2 -->
+
+                <div class="info-card fade-in-up">
+
+                    <div class="info-icon">
+
+                        <!-- moon icon -->
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3>Pernoite</h3>
+
+                    <p>
+                        Caso queira dormir no sítio, será cobrado duas diárias, com direito
+                        ao uso do espaço das 08:00 de um dia até 20:00 do dia seguinte.
+                    </p>
+
+                </div>
+
+                <!-- CARD 3 -->
+
+                <div class="info-card fade-in-up">
+
+                    <div class="info-icon">
+
+                        <!-- dollar icon -->
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <path d="M17 5H9a4 4 0 000 8h6a4 4 0 010 8H7"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3>Valores</h3>
+
+                    <p>
+                        O valor pode variar conforme o número de pessoas, dia da semana
+                        e finais de semana. Entre em contato para saber mais.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAMILIA -->
+
+    <section id="familia" class="section family-section">
+
+        <div class="family-container">
+
+            <div class="family-text fade-in-up">
+
+                <h2>Sobre a Família Olmedo</h2>
+
+                <p>
+                    O Sítio Olmedo nasceu do sonho de criar um espaço onde famílias pudessem
+                    se reunir, celebrar e criar memórias inesquecíveis. Há anos cultivamos
+                    esse pedaço de natureza com carinho, transformando-o em um refúgio
+                    acolhedor para quem busca tranquilidade e diversão ao ar livre.
+                </p>
+
+                <p>
+                    Nossa família acredita que os melhores momentos da vida são aqueles
+                    compartilhados com as pessoas que amamos, cercados pela beleza da
+                    natureza. É esse sentimento que nos motiva a receber cada visitante
+                    como parte da nossa própria família.
+                </p>
+
+            </div>
+
+            <div class="family-image fade-in-up">
+
+                <img src="assets/familia.png" alt="Família Olmedo" loading="lazy" />
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="section gallery">
+
+        <h2>Galeria de Fotos</h2>
+
+        <div class="gallery-container">
+
+            <button class="gallery-btn left" onclick="prevImage()">‹</button>
+
+            <img id="galleryImage" src="assets/casa.png">
+
+            <button class="gallery-btn right" onclick="nextImage()">›</button>
+
+        </div>
+
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+
+    <section id="localizacao" class="section">
+
+        <h2>Onde Ficamos</h2>
+
+        <div class="map">
+
+            <iframe src="https://www.google.com/maps?q=-29.8653985,-51.0494803&output=embed" width="100%" height="400"
+                style="border:0" loading="lazy">
+            </iframe>
+
+        </div>
+
+        <p class="location-text">
+            Sítio Olmedo – Gravataí, RS
+        </p>
+
+    </section>
+
+    <!-- WHATSAPP FLOAT -->
+
+    <a href="https://wa.me/5500000000000" class="whatsapp" target="_blank">
+
+        <img src="assets/whatsapp.png" style="width: 30px;">
+
+    </a>
+
+    <!-- FOOTER -->
+
+    <footer id="contato">
+
+        <div class="footer-container">
+
+            <div>
+                <h3>Sítio Olmedo</h3>
+                <p>Um espaço perfeito para reunir família e amigos.</p>
+            </div>
+
+            <div>
+
+                <h4>Redes Sociais</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+
+            </div>
+
+            <div>
+
+                <h4>Localização</h4>
+
+                <p>Viamão – RS</p>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+
+            © Todos os direitos reservados – Sítio Olmedo
+
+        </p>
+
+    </footer>
+
+    <script src="./js/landing.js"></script>
+
+</body>
+
+</html>

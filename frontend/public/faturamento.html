@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Faturamento | CRM Sítio</title>
+  <link rel="stylesheet" href="css/faturamento.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Sítio Olmedo</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="reservas.html">Reservas</a></li>
+      <li class="active"><a href="faturamento.html">Faturamento</a></li>
+      <li><a href="clientes.html">Clientes</a></li>
+      <li><a href="./agendamento.html">Fazer Reserva</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <header>
+      <h1>Faturamento</h1>
+    </header>
+
+    <!-- Card Total -->
+    <section class="cards">
+      <div class="card">
+        <h3>Faturamento Total</h3>
+        <p id="faturamentoTotal">R$ 0</p>
+      </div>
+    </section>
+
+    <!-- Tabela -->
+    <section class="faturamento-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Entrada</th>
+            <th>Saída</th>
+            <th>Dias</th>
+            <th>Valor Pago</th>
+          </tr>
+        </thead>
+        <tbody id="listaFaturamento">
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/faturamento.js"></script>
+</body>
+</html>

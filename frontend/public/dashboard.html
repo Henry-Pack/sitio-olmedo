@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CRM | Sítio</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Sítio Olmedo</h2>
+      <nav>
+        <ul>
+          <li class="active">Dashboard</li>
+          <li><a href="./reservas.html">Reservas</a></li>
+          <li> <a href="./faturamento.html">Faturamento</a></li>
+          <li><a href="./clientes.html">Clientes</a></li>
+          <li><a href="./agendamento.html">Fazer Reserva</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="main-content">
+
+      <header>
+        <h1>Visão Geral</h1>
+        <span id="currentDate"></span>
+      </header>
+
+      <!-- Cards métricas -->
+      <section class="cards">
+
+        <div class="card">
+          <h3>Reservas do Mês</h3>
+          <p id="reservasMes">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Faturamento do Mês</h3>
+          <p id="faturamentoMes">R$ 0</p>
+        </div>
+
+        <div class="card">
+          <h3>Ocupação do Mês</h3>
+          <p id="ocupacaoMes">0%</p>
+        </div>
+
+      </section>
+
+      <!-- Reservas da semana -->
+      <section class="reservas-semana">
+        <h2>Reservas da Semana</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Entrada</th>
+              <th>Saída</th>
+              <th>Pessoas</th>
+            </tr>
+          </thead>
+          <tbody id="listaReservasSemana">
+          </tbody>
+        </table>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Reservar | Sítio</title>
+  <link rel="stylesheet" href="css/agendamento.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <section class="fotos">
+
+      <div class="carousel">
+
+        <button class="arrow left" id="prev">❮</button>
+
+        <img id="imagemPrincipal" src="assets/casa.png">
+
+        <button class="arrow right" id="next">❯</button>
+
+      </div>
+
+      <div class="miniaturas">
+
+        <img src="assets/casa.png" class="thumb active">
+        <img src="assets/piscina.png" class="thumb">
+        <img src="assets/fogueira.png" class="thumb">
+
+      </div>
+
+    </section>
+
+    <section class="reserva-box">
+
+      <h2>Reserve sua data</h2>
+
+      <label>Check-in</label>
+      <input type="date" id="checkin">
+
+      <label>Check-out</label>
+      <input type="date" id="checkout">
+
+      <label>Número de pessoas</label>
+      <input type="number" id="pessoas" min="1" max="50">
+
+      <label>Aluguel para:</label>
+      <textarea id="motivo" maxlength="50" placeholder="Ex: Festa de Aniversário"></textarea>
+      <small><span id="contador">0</span>/50 caracteres</small>
+
+      <button id="reservarBtn">Reservar</button>
+
+    </section>
+
+  </div>
+
+  <script src="js/agendamento.js"></script>
+</body>
+
+</html>

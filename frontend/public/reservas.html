@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservas | CRM Sítio</title>
+  <link rel="stylesheet" href="css/reservas.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Sítio Olmedo</h2>
+    <ul>
+      <li><a href="./dashboard.html">Dashboard</a></li>
+      <li class="active"><a href="./reservas.html">Reservas</a></li>
+      <li> <a href="./faturamento.html">Faturamento</a></li>
+      <li><a href="./clientes.html">Clientes</a></li>
+      <li><a href="./agendamento.html">Fazer Reserva</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <header class="calendar-header">
+      <button id="prevWeek">⬅</button>
+      <h1 id="monthTitle"></h1>
+      <button id="nextWeek">➡</button>
+    </header>
+
+    <section class="calendar" id="calendar"></section>
+
+  </main>
+
+</div>
+
+<script src="js/reservas.js"></script>
+</body>
+</html>

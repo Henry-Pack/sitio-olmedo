@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clientes | CRM Sítio</title>
+  <link rel="stylesheet" href="css/clientes.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Sítio Olmedo</h2>
+    <nav>
+      <ul>
+        <li><a href="./dashboard.html">Dashboard</a></li>
+        <li><a href="./reservas.html">Reservas</a></li>
+        <li> <a href="./faturamento.html">Faturamento</a></li>
+        <li class="active">Clientes</li>
+        <li><a href="./agendamento.html">Fazer Reserva</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo -->
+  <main class="main-content">
+
+    <header>
+      <h1>Clientes</h1>
+      <input type="text" id="searchCliente" placeholder="Buscar cliente...">
+    </header>
+
+    <section class="clientes-table">
+
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Última Reserva</th>
+            <th>Motivo</th>
+            <th>Ação</th>
+          </tr>
+        </thead>
+        <tbody id="listaClientes">
+        </tbody>
+      </table>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/clientes.js"></script>
+</body>
+</html>
