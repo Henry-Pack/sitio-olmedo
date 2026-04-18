@@ -1,5 +1,5 @@
 const togglePassword = document.getElementById("togglePassword");
-const passwordInput = document.getElementById("password");
+const senhaInput = document.getElementById("senha");
 const loginForm = document.getElementById("loginForm");
 
 // Mostrar/ocultar senha
@@ -12,27 +12,29 @@ togglePassword.addEventListener("click", () => {
 loginForm.addEventListener("submit", async (e) => {
   e.preventDefault();
 
-  const name = document.getElementById("name").value;
-  const password = passwordInput.value;
+  const email = document.getElementById("email").value;
+  const senha = senhaInput.value;
 
   try {
-    const response = await fetch("/api/login", {
+    const response = await fetch("http://localhost:3000/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ name, password }),
+      body: JSON.stringify({ email, senha }),
     });
 
     const data = await response.json();
 
     if (response.ok) {
-      window.location.href = "/dashboard.html";
+      localStorage.setItem("token", data.token);
+
+      window.location.href = "./agendamento.html";
     } else {
       alert(data.message || "Erro ao fazer login");
     }
 
   } catch (error) {
-    alert("Erro no servidor.");
+    alert(data.error);
   }
 });

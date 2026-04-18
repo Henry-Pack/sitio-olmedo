@@ -11,44 +11,89 @@
 
   <div class="container">
 
+    <!-- ========================= -->
+    <!-- CARROSSEL -->
+    <!-- ========================= -->
+
     <section class="fotos">
 
       <div class="carousel">
-
         <button class="arrow left" id="prev">❮</button>
 
-        <img id="imagemPrincipal" src="assets/casa.png">
+        <img id="imagemPrincipal" src="assets/casa.png" alt="Imagem do sítio">
 
         <button class="arrow right" id="next">❯</button>
-
       </div>
 
       <div class="miniaturas">
-
         <img src="assets/casa.png" class="thumb active">
         <img src="assets/piscina.png" class="thumb">
         <img src="assets/fogueira.png" class="thumb">
-
       </div>
-
     </section>
+
+    <!-- ========================= -->
+    <!-- DESCRIÇÃO -->
+    <!-- ========================= -->
+
+    <section class="descricao">
+      <h2>Sobre o Sítio</h2>
+
+      <p>
+        O Sítio Olmedo é o lugar perfeito para reunir amigos e família em um ambiente
+        natural, confortável e cheio de opções de lazer.
+      </p>
+
+      <p>
+        Com estrutura completa para eventos, momentos de descanso ou celebrações,
+        você terá tudo o que precisa para criar memórias inesquecíveis.
+      </p>
+
+      <ul>
+        <li>🏊 Piscina ampla</li>
+        <li>🔥 Espaço para fogueira</li>
+        <li>🍖 Churrasqueira equipada</li>
+        <li>🌳 Área verde espaçosa</li>
+        <li>🏡 Casa para pernoite</li>
+      </ul>
+    </section>
+
+    <!-- ========================= -->
+    <!-- BOX DE RESERVA -->
+    <!-- ========================= -->
 
     <section class="reserva-box">
 
       <h2>Reserve sua data</h2>
 
-      <label>Check-in</label>
+      <label for="tipo">Tipo de aluguel</label>
+      <select id="tipo">
+        <option value="day_use">Day Use</option>
+        <option value="pernoite">Pernoite</option>
+      </select>
+
+      <!-- BLOCO DINÂMICO -->
+      <div id="regras"></div>
+
+      <label for="checkin">Check-in</label>
       <input type="date" id="checkin">
 
-      <label>Check-out</label>
-      <input type="date" id="checkout">
+      <div id="checkoutGroup" style="display: none;">
+        <label for="checkout">Check-out</label>
+        <input type="date" id="checkout">
+      </div>
 
-      <label>Número de pessoas</label>
-      <input type="number" id="pessoas" min="1" max="50">
+      <label for="pessoas">Número de pessoas</label>
+      <input type="number" id="pessoas" min="1" max="70">
 
-      <label>Aluguel para:</label>
+      <label for="motivo">Aluguel para:</label>
       <textarea id="motivo" maxlength="50" placeholder="Ex: Festa de Aniversário"></textarea>
       <small><span id="contador">0</span>/50 caracteres</small>
+
+      <div id="precoBox">
+        <strong>Total:</strong>
+        <span id="preco">R$ 0</span>
+      </div>
 
       <button id="reservarBtn">Reservar</button>
 
@@ -56,7 +101,7 @@
 
   </div>
 
-  <script src="js/agendamento.js"></script>
+  <script src="js/agendamento.js"  src></script>
 </body>
 
 </html>
